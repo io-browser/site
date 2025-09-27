@@ -1,0 +1,37 @@
+as Base import "../base"
+as Navbar import "../components/navbar"
+as Footer import "../components/footer"
+as Button import "../components/button"
+
+link "./css/index"
+
+serve (
+    <Base>
+        <Navbar/>
+        <main class="main-content">
+            <section class="hero">
+                <div>
+                    <p>Thanks For Downloading io</p>
+                    <Button>Download</Button>
+                </div>
+                <img src="./io.png" alt="io" width="512" hight="512"/>
+            </section>
+
+            <section class="features">
+            <div class="feature-card">
+                <h2>Open Source</h2>
+                <p>Fully open source browser, see what we code.</p>
+            </div>
+            <div class="feature-card">
+                <h2>Growing Features</h2>
+                <p>Continuestly adding new features to make user experience great.</p>
+            </div>
+            <div class="feature-card">
+                <h2>Chromium Base</h2>
+                <p>Build on top of Chromium for Chromium lovers.</p>
+            </div>
+            </section>
+        </main>
+        <Footer/>
+    </Base>
+)

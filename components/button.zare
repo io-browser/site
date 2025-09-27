@@ -1,0 +1,7 @@
+link "./css/button.css"
+
+serve (
+    <a class="button-component" href="https://github.com/io-browser/io/releases/latest">
+        @(slot)
+    </a>
+)

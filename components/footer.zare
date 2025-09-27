@@ -1,0 +1,17 @@
+use date
+
+link "./css/footer"
+
+serve (
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">io</div>
+            <ul class="footer-links">
+                <li><a href="https://github.com/io-browser/io/releases/latest">Download</a></li>
+                <li><a href="https://github.com/io-browser/io">Github</a></li>
+                <li><a href="https://github.com/io-browser/io/blob/main/CHANGELOG.md">Changelog</a></li>
+            </ul>
+            <div class="footer-copy">&copy; @getFullYear(getNow()) io. All rights reserved.</div>
+        </div>
+    </footer>
+)

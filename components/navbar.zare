@@ -1,0 +1,16 @@
+link "./css/navbar"
+import "./js/navbar"
+
+serve (
+    <nav class="navbar">
+        <div class="nav-logo">☄️ io</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="https://github.com/io-browser/io/releases/latest">Download</a></li>
+            <li><a href="https://github.com/io-browser/io">Github</a></li>
+            <li><a href="https://github.com/io-browser/io/blob/main/CHANGELOG.md">Changelog</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+)
